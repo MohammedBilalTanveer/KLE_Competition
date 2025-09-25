@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: url('./beautiful010.jpg');
+            width: 100vw;
+            height: 100vh;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+        }
+        .login{
+            width: 500px;
+            height: auto;
+            background-color: rgba(0, 0, 0, 0.33);
+            padding: 20px;
+        }
+        h1{
+            margin-bottom: 10px;
+            font-size: 2.5rem;
+        }
+        input{
+            padding: 20px;
+            background-color: rgba(0, 0, 0, 0.344);
+            border-radius: 20px;
+            margin: 20px 0px;
+            color: white;
+        }
+        button{
+            padding: 12px 24px;
+            background-color: black;
+            color: white;
+            font-weight: bold;
+            border-radius: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="login-page">
+        <div class="login">
+            <div class="head">
+                <h1>Welcome Back</h1>
+                <h4>Login to Continue</h4>
+            </div>
+            <div class="inputing">
+                <h2>Enter Username</h2>
+                <input type="text" placeholder="name" name="name" id="name">
+                <h2>Enter Password</h2>
+                <input type="password" placeholder="password" name="password" id="password">
+            </div>
+            <div class="submit">
+                <button onclick="submit()">submit</button>
+            </div>
+        </div>
+    </div>
+    <script>
+        var name = document.getElementById('name').value;
+        var password = document.getElementById('password').value;
+        function submit(){
+        if (document.getElementById('name').value =='admin' && document.getElementById('password').value == "admin123")
+        {
+            window.location.href='./index.html';
+        }
+        else{
+            alert('login failed due to incorrect username or password')
+        }
+    }
+    </script>
+</body>
+</html>
